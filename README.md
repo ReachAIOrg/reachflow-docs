@@ -8,6 +8,8 @@ ReachFlow helps your team find potential customers in Telegram and reply using y
 
 [Создать пространство · Sign up](https://reachflow.tech/start) · [Войти · Sign in](https://reachflow.tech/login) · [Тарифы · Pricing](https://reachflow.tech/pricing)
 
+[Пример диалога и передачи в CRM](ru/example.md) · [Sample chat and CRM handoff](en/example.md)
+
 | Язык · Language | Первая настройка · Setup | Свои диалоги · Existing chats | Новые контакты · New contacts |
 | --- | --- | --- | --- |
 | [Русский](ru/README.md) | [Подключить Telegram](ru/start.md) | [Проверить ответ](ru/seller.md) | [Найти контакты](ru/discovery.md) |

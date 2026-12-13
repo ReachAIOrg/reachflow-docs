@@ -4,6 +4,8 @@
 
 Jamoangiz uchun [ish maydoni yarating](https://reachflow.tech/start). Telegram hisobini ulang, mahsulot shartlarini kiriting va sun’iy intellekt yordamida ishlaydigan sotuvchi qaysi suhbatlarda javob berishini tanlang.
 
+[AI sotuvchining javobini ikkita xabar orqali tekshirish](example.md)
+
 Birinchi marta kirgan bo‘lsangiz, [Telegramni ulab, birinchi javobni tekshiring](start.md).
 
 | Vazifa | Qo‘llanma |

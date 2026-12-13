@@ -4,6 +4,8 @@
 
 [Create a workspace](https://reachflow.tech/start) for your team. Connect a Telegram account, add your offer and decide which conversations the AI seller can handle.
 
+[Test an AI sales reply with two messages](example.md)
+
 New to ReachFlow? [Connect Telegram and check your first reply](start.md). If you already have a workspace, pick a task.
 
 | I want to | Guide |

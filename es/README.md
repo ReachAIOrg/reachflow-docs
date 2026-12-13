@@ -4,6 +4,8 @@
 
 [Crea un espacio de trabajo](https://reachflow.tech/start) para tu equipo. Conecta Telegram, añade las condiciones de tu oferta y decide en qué conversaciones puede responder el vendedor de IA.
 
+[Cómo evaluar la respuesta del vendedor de IA con dos mensajes](example.md)
+
 Si acabas de llegar, [conecta Telegram y revisa la primera respuesta](start.md). Si ya tienes un espacio, elige una tarea.
 
 | Quiero | Guía |
