@@ -26,6 +26,8 @@ Open the list of qualified leads. Compare the reason for each match with the ori
 
 If vendors dominate, add exclusion criteria for their ads. If you find too few people, reset any result filters and review the sources. Change one condition at a time and check the cost before each new search.
 
+If the person is already in your CRM, a new search keeps the segment on their contact card. The seller uses this segment when drafting a message. Check the card and update the segment if needed before sending.
+
 If the person has agreed to be contacted, choose Prepare the first message when available. Check the account, recipient and draft before sending. Then open the [dialog](seller.md).
 
 [All guides](README.md) · [Sign in](https://reachflow.tech/login)

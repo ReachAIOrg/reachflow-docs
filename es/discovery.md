@@ -26,6 +26,8 @@ Compara el motivo de selección con la publicación original o la descripción d
 
 Si aparecen muchos proveedores, añade criterios para excluir sus anuncios. Si hay pocos resultados, borra los filtros de visualización y revisa las fuentes. Cambia una condición cada vez y revisa el coste antes de iniciar otra búsqueda.
 
+Si la persona ya estaba en el CRM, la búsqueda conserva el segmento de su ficha. El vendedor usa ese segmento para redactar el mensaje. Abre la ficha, comprueba el segmento y cámbialo si hace falta antes de enviar.
+
 Si tienes permiso para contactar con la persona, usa la opción de preparar el primer mensaje cuando esté disponible. Comprueba destinatario, cuenta y texto antes de enviarlo. Abre después la [conversación](seller.md).
 
 [Todas las guías](README.md) · [Entrar](https://reachflow.tech/login)

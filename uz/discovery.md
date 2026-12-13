@@ -26,6 +26,8 @@ Tanlov sababini asl xabar yoki manba tavsifi bilan solishtiring. So‘rov sanasi
 
 Sotuvchilar ko‘p bo‘lsa, ularning reklama belgilarini istisnolarga kiriting. Odamlar kam bo‘lsa, natija filtrlarini olib tashlab, manbalarni tekshiring. Har safar bitta shartni o‘zgartiring va yangi qidiruv narxini tekshiring.
 
+Agar kontakt avvaldan CRM tizimida bo‘lsa, yangi qidiruv uning kartasidagi segmentni saqlab qoladi. Sotuvchi xabarni tayyorlashda shu segmentni hisobga oladi. Yuborishdan oldin kartani ochib, segmentni tekshiring va kerak bo‘lsa o‘zgartiring.
+
 Odam bilan bog‘lanishga ruxsat bo‘lsa, mavjud bo‘lganda birinchi xabarni tayyorlash imkoniyatini tanlang. Yuborishdan oldin oluvchi, hisob va matnni tekshiring. Keyin [suhbatni](seller.md) oching.
 
 [Barcha qo‘llanmalar](README.md) · [Kirish](https://reachflow.tech/login)
