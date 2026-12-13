@@ -1,0 +1,72 @@
+# ReachFlow workspace guides
+
+> ReachFlow is a Telegram sales workspace for managing contacts, searching by audience segment and replying with an AI seller using the team's product knowledge. These are public user guides. Actual account status, permissions, quotes and delivery must be checked in the selected workspace.
+
+Search alone does not send messages. Starting the seller in a dialog can send a real message immediately, including in an empty chat. Preparing a draft and authorizing a send are different actions.
+
+## Product
+
+- [ReachFlow](https://reachflow.tech/)
+- [Sign up](https://reachflow.tech/start)
+- [Sign in](https://reachflow.tech/login)
+- [Current plans](https://reachflow.tech/pricing)
+
+## Русский
+
+- [Как работать в ReachFlow](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/README.md)
+- [Как подключить Telegram и проверить первый ответ](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/start.md)
+- [Как перенести информацию с сайта в «Знания»](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/knowledge.md)
+- [Как запустить и остановить ИИ-продавца в одном диалоге](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/seller.md)
+- [Как найти контакты в Telegram по сегменту](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/discovery.md)
+- [Где найти контакты, сделки и запущенные задачи](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/workspace.md)
+- [На что хватит 350 пробных кредитов ReachFlow](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/billing.md)
+- [Как дать задачу ИИ-продавцу или ChatGPT](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/agents.md)
+- [Частые вопросы о ReachFlow](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/ru/faq.md)
+
+## English
+
+- [ReachFlow workspace guide](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/README.md)
+- [Connect Telegram and check your first reply](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/start.md)
+- [Add a website, product terms and audience to Knowledge](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/knowledge.md)
+- [Start or stop the AI seller in one Telegram dialog](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/seller.md)
+- [Find Telegram contacts by segment with Discovery](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/discovery.md)
+- [Find contacts, deals and active tasks in the workspace](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/workspace.md)
+- [What can I do with 350 trial credits?](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/billing.md)
+- [Give the AI seller or ChatGPT a task](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/agents.md)
+- [ReachFlow frequently asked questions](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/en/faq.md)
+
+## Қазақша
+
+- [ReachFlow жұмыс кеңістігін пайдалану](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/README.md)
+- [Telegram қосу және алғашқы жауапты тексеру](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/start.md)
+- [Сайттағы мәліметтерді білім базасына қосу](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/knowledge.md)
+- [Бір диалогта ЖИ-сатушыны іске қосу және тоқтату](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/seller.md)
+- [Telegram желісінде сегмент бойынша іздеу](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/discovery.md)
+- [Контактілер, мәмілелер және басталған тапсырмалар](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/workspace.md)
+- [Сынақтағы 350 кредит неге жетеді?](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/billing.md)
+- [ЖИ-сатушыға немесе ChatGPT қызметіне тапсырма беру](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/agents.md)
+- [ReachFlow туралы жиі қойылатын сұрақтар](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/kk/faq.md)
+
+## Español
+
+- [Cómo usar el espacio de trabajo de ReachFlow](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/README.md)
+- [Conecta Telegram y revisa la primera respuesta](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/start.md)
+- [Añade tu web y las condiciones del producto](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/knowledge.md)
+- [Activa o detén el vendedor de IA en una conversación](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/seller.md)
+- [Busca contactos en Telegram por segmento con Discovery](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/discovery.md)
+- [Encuentra contactos, oportunidades y tareas activas](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/workspace.md)
+- [¿Para qué sirven los 350 créditos de prueba?](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/billing.md)
+- [Asigna tareas al vendedor de IA o a ChatGPT](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/agents.md)
+- [Preguntas frecuentes sobre ReachFlow](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/es/faq.md)
+
+## O‘zbekcha
+
+- [ReachFlow ish maydonidan foydalanish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/README.md)
+- [Telegramni ulash va birinchi javobni tekshirish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/start.md)
+- [Saytdagi ma’lumotlarni bilimlar bazasiga qo‘shish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/knowledge.md)
+- [Bitta suhbatda AI sotuvchini ishga tushirish yoki to‘xtatish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/seller.md)
+- [Telegramda segment bo‘yicha kontaktlarni qidirish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/discovery.md)
+- [Kontaktlar, bitimlar va faol topshiriqlarni topish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/workspace.md)
+- [Sinov davridagi 350 kredit nimaga yetadi?](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/billing.md)
+- [AI sotuvchi yoki ChatGPT’ga topshiriq berish](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/agents.md)
+- [ReachFlow haqida ko‘p so‘raladigan savollar](https://raw.githubusercontent.com/ReachAIOrg/reachflow-docs/main/uz/faq.md)
