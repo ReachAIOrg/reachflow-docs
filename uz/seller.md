@@ -25,8 +25,8 @@ Sotuvchini to‘xtating. Shu suhbatda ishga tushirish tugmasi yana paydo bo‘lg
 
 ## Yangi kiruvchi xabarlarga javob berish
 
-Sozlamalar → Avtomatlashtirish bo‘limini oching. Yangi kiruvchi xabarlarga avtomatik javob berish yoqilsa, sotuvchi birinchi bo‘lib yozganlarga javob beradi. CRMda yo‘q odamlardan xabar qabul qilish alohida sozlanadi. Menejer o‘z zimmasiga olgan suhbat qo‘lda davom etadi.
+Sozlamalar → Avtomatlashtirish bo‘limida notanish odamlardan xabar qabul qilishga ruxsat berishingiz mumkin. AI javob berishi uchun kerakli suhbatni oching, yuboruvchi akkaunt va oxirgi xabarni tekshiring. AI sotuvchini shu suhbatda ishga tushiring.
 
-Bu qoidalar butun ish maydoniga tegishli. Bitta chatni sinash uchun ularni o‘zgartirmang. Avtomatlashtirishni yoqsangiz, saqlang va yangi savolga javobni tekshiring. Ish vaqti va kutish muddatini hisobga oling. Avtomatik boshlashni to‘xtatish uchun qoidani o‘chiring, saqlang va faol suhbatlarni alohida tekshiring.
+Ma’lumot yetishmasa, sotuvchi savolni menejerga qoldirishi mumkin. Bildirishnomani tekshiring, bilimlar bazasini to‘ldiring va javob hali ham kerakligiga ishonch hosil qiling.
 
 [Barcha qo‘llanmalar](README.md) · [Kirish](https://reachflow.tech/login)

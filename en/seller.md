@@ -25,8 +25,8 @@ Select Stop AI seller. Verify you can start it again in that dialog. Check the s
 
 ## Handle new inbound messages
 
-Open Settings → Automation. Answer new inbound messages automatically lets the seller reply when someone writes first. For people outside the CRM, check Accept inbound from strangers separately. Dialogs already taken over by a team member stay manual.
+In Settings → Automation, Accept inbound from strangers lets the workspace receive conversations from new people. To let the AI reply, open the dialog, check the sending account and latest message, then start the AI seller for that dialog.
 
-These settings apply across the workspace. Leave them unchanged for a single-chat test. If you enable automation, save and verify a new incoming question. Allow for working hours and any configured delay. To stop automatic starts, disable the rule, save and check active dialogs separately.
+If the seller lacks information, it may flag a question for your team. Check the alert, update Knowledge and make sure a reply is still needed.
 
 [All guides](README.md) · [Sign in](https://reachflow.tech/login)

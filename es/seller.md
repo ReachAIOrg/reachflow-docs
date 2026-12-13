@@ -25,8 +25,8 @@ Detén el vendedor y comprueba que puedes volver a iniciarlo en ese chat. Revisa
 
 ## Responde a nuevos mensajes entrantes
 
-En Ajustes → Automatización, activa las respuestas automáticas si quieres que el vendedor responda a quienes escriban primero. La recepción de mensajes de personas ajenas al CRM se configura aparte. Las conversaciones que asumió una persona siguen en modo manual.
+En Ajustes → Automatización puedes permitir que el espacio reciba mensajes de personas que aún no figuran en tu CRM. Para que la IA responda, abre la conversación, comprueba la cuenta y el último mensaje y activa el vendedor de IA en ese chat.
 
-Estas reglas afectan a todo el espacio. Déjalas como están si solo pruebas un chat. Si activas la automatización, guarda y verifica una consulta nueva. Ten en cuenta el horario y las pausas configuradas. Para impedir nuevos inicios automáticos, desactiva la regla, guarda y revisa los chats activos por separado.
+Si faltan datos, el vendedor puede dejar la pregunta a tu equipo. Revisa el aviso, actualiza la base de conocimientos y comprueba si aún hace falta responder.
 
 [Todas las guías](README.md) · [Entrar](https://reachflow.tech/login)
